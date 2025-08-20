@@ -17,7 +17,7 @@
 # Hi, I'm Rusi
 
 ## 🌌 About Me
-I’m a **Laboratory Prototype Scientist** in Planetary Physics at the University of Leicester, specializing in **space instrumentation design** and **scientific software development**. My work spans across **physics**, **data analysis**, and **hardware control** to contribute to current and upcoming **ESA missions**.
+I’m a **Laboratory Prototype Scientist** in Planetary Physics at the University of Leicester, specializing in **space instrumentation design**, **prototyping** and **scientific software development**. My work spans across **physics**, **data analysis**, and **hardware control** to contribute to current and upcoming **ESA missions**.
 
 
 ### Currently Learning
@@ -30,7 +30,7 @@ Utilizing the Github Student Developer Pack to explore and learn more about work
 
 **Mission involvement**:
 - **Einstein Probe (2024)** - Tested flight-spare sCMOS sensors for the WXT instrument, launched in 2024.
-- **THESEUS (proposed)** - Developed and characterized next-generation CMOS X-ray detectors.
+  
 - **PANGAEA** - Delivered a novel handheld instrument for astronaut exploration to the European Astronaut Centre (EAC).
 
 ---
@@ -54,7 +54,8 @@ Utilizing the Github Student Developer Pack to explore and learn more about work
 ## 🚀 Projects  
 
 - **PANGAEA (ESA)** - Developed Python/C++ software to operate and use the GUI on a novel handheld instrument for future astronaut missions.
-- 
+
+- **Spectroscopy Facility** - Developed Python software to control instrumentation including ThorLabs Stages, Optometrics Motor Controllers, Monochromators, Newport Detectors and Power Meters.
 
 ---
 
