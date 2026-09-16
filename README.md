@@ -17,21 +17,13 @@
 # Hi, I'm Rusi
 
 ## 🌌 About Me
-I’m a **Laboratory Prototype Scientist** in Planetary Physics at the University of Leicester, specializing in **space instrumentation design**, **prototyping** and **scientific software development**. My work spans across **physics**, **data analysis**, and **hardware control** to contribute to current and upcoming **ESA missions**.
+I’m a **Laboratory Prototype Scientist** in Planetary Physics at the University of Leicester, specializing in **space instrumentation design**, **prototyping** and **scientific software development**. My work spans across **physics**, **data analysis**, and **hardware control** to contribute to current and upcoming **ESA & NASA missions**.
 
 
 ### Currently Learning
 - **Cloud Data**: AWS (S3, Lambda, Redshift)
 - **Data Analysis & Visualization**: NumPy, Matplotlib, Pandas, Tableau  
 - **Databases**: MongoDB, PostgreSQL
-
-Utilizing the Github Student Developer Pack to explore and learn more about working with AWS, SQL and data visualization!
-
-
-**Mission involvement**:
-- **Einstein Probe (2024)** - Tested flight-spare sCMOS sensors for the WXT instrument, launched in 2024.
-  
-- **PANGAEA** - Delivered a novel handheld instrument for astronaut exploration to the European Astronaut Centre (EAC).
 
 ---
 
